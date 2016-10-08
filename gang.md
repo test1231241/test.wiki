@@ -1,1 +1,1 @@
-![smile" onmouseover="prompt(1)"></p><h1>](x)
+![smile" onmouseover="prompt(1)](x)
