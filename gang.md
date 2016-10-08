@@ -1,1 +1,1 @@
-![x" onerror=alert(1);](x" onerror=alert(1);)
+![' onerror='alert(1);'](x)
